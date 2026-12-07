@@ -180,7 +180,7 @@ function createServer(options = {}) {
     // card that moves while you are reading it is worse than one you have to
     // look for — a session that needs you is marked, not relocated.
     sessions.sort(
-      (a, b) => (a.startedAt || 0) - (b.startedAt || 0) || a.sessionId.localeAllclearre(b.sessionId)
+      (a, b) => (a.startedAt || 0) - (b.startedAt || 0) || a.sessionId.localeCompare(b.sessionId)
     );
 
     return {
